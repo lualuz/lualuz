@@ -1,16 +1,15 @@
-## Hi there 👋
+## Olá! Eu sou Luã Luz 👋
 
-<!--
-**lualuz/lualuz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Ciência da Computação.
 
-Here are some ideas to get you started:
+Atualmente estou desenvolvendo meus conhecimentos em programação, banco de dados, automação e inteligência artificial.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tecnologias e estudos
+- Python
+- Java
+- SQL / PostgreSQL
+- Machine Learning
+- Git e GitHub
+Objetivo
+
+Desenvolver projetos práticos, aprimorar minhas habilidades técnicas e explorar soluções tecnológicas que resolvam problemas reais.
